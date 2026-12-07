@@ -2,6 +2,10 @@
 
 This is a [LazyVim](https://lazyvim.github.io/) configuration with the local Cendre theme (Oxocarbon is also bundled), Telescope, blink.cmp, Snacks Explorer, and local overrides for TypeScript, Go, Rust, Python, Docker, SQL, Protocol Buffers, and GraphQL.
 
+## Third-party themes
+
+The Cendre theme comes from [Aejkatappaja/cendre](https://github.com/Aejkatappaja/cendre) and Oxocarbon from [nyoom-engineering/oxocarbon.nvim](https://github.com/nyoom-engineering/oxocarbon.nvim). Both are MIT licensed; their notices are in `lua/cendre/LICENSE` and `lua/oxocarbon/LICENSE`.
+
 ## Setup
 
 Install Neovim 0.11.2 or newer with LuaJIT, Git, ripgrep, and a C compiler for Treesitter parsers. A Nerd Font improves icons. `lazygit` is needed for the `<leader>gg` shortcut. Node.js is needed for GraphQL and Prettier; the Rust toolchain supplies `rustfmt`. Language servers and other tools can be installed through `:Mason` after startup.
