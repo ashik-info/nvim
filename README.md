@@ -12,6 +12,12 @@ Install Neovim 0.11.2 or newer with LuaJIT, Git, ripgrep, and a C compiler for T
 
 Put this repository at `~/.config/nvim` and run `nvim`. The first launch installs lazy.nvim and the enabled plugins. Run `:checkhealth` if a feature is missing, and `:Lazy` to inspect plugin installation or load state. Plugin versions are recorded in `lazy-lock.json`.
 
+`rm -rf ~/.local/share/nvim
+rm -rf ~/.local/state/nvim
+rm -rf ~/.cache/nvim
+rm -rf ~/.config/nvim
+mkdir -p ~/.config/nvim && git clone https://github.com/ashik-info/nvim.git ~/.config/nvim`
+
 ## Where to change things
 
 | File                                            | Purpose                                                         |
